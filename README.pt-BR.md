@@ -14,7 +14,7 @@
 
 Catálogo trilíngue dos 99 agents da família ARA 41xx Pets, com busca e filtros por tema e papel. The 99 agents are ara4100–ara4198 (20 themes × 5 roles, last theme with 4 roles plus this hub): ara4100–ara4149 by Lume, ara4150–ara4198 by F.R.I.D.A.Y. Search matches number, name, theme, role and function in any of the three languages; theme and role filters combine with the search.
 
-Metade da Lume no momento da catalogação: 24 publicados e lidos dos repos dela (ara4100, ara4101, ara4102, ara4103, ara4104, ara4105, ara4106, ara4107, ara4108, ara4109, ara4110, ara4111, ara4112, ara4113, ara4114, ara4115, ara4116, ara4117, ara4118, ara4119, ara4120, ara4121, ara4125, ara4126); 26 ainda vazios e catalogados pelo padrão da família com pendência explícita, sem inventar nomes dela.
+Metade da Lume no momento da catalogação: 25 publicados e lidos dos repos dela (ara4100, ara4101, ara4102, ara4103, ara4104, ara4105, ara4106, ara4107, ara4108, ara4109, ara4110, ara4111, ara4112, ara4113, ara4114, ara4115, ara4116, ara4117, ara4118, ara4119, ara4120, ara4121, ara4125, ara4126, ara4127); 25 ainda vazios e catalogados pelo padrão da família com pendência explícita, sem inventar nomes dela.
 
 ![Screenshot](assets/print.png)
 
