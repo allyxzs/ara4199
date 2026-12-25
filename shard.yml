@@ -1,0 +1,10 @@
+name: ara4199
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Care Atlas — trilingual catalog of the 99 ARA 41xx Pets agents with search and theme/role filters (ARA 4199, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4199:
+    main: src/main.cr
