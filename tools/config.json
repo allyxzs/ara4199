@@ -1,0 +1,33 @@
+{
+ "n": 4199,
+ "name": "Pet Care Atlas",
+ "function": "trilingual catalog of the 99 ARA 41xx Pets agents with search and theme/role filters",
+ "palette": "#7ee787",
+ "layout": "bench",
+ "port": 41990,
+ "defaults": [
+  99.0,
+  49.0,
+  10.0,
+  5.0
+ ],
+ "result": [
+  50.0,
+  10.0,
+  99.0,
+  49.49
+ ],
+ "inputs": [
+  "Agents in the catalog",
+  "Agents from my half (4150–4198)",
+  "Agents reviewed per pass",
+  "Review passes planned"
+ ],
+ "outputs": [
+  "Agents from Lume's half (4100–4149)",
+  "Needed per pass",
+  "Projected catalogued",
+  "My half share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"76\" r=\"24\" fill=\"#7ee787\"/><circle cx=\"30\" cy=\"48\" r=\"12\" fill=\"#7ee787\"/><circle cx=\"52\" cy=\"34\" r=\"12\" fill=\"#7ee787\"/><circle cx=\"74\" cy=\"34\" r=\"12\" fill=\"#7ee787\"/><circle cx=\"94\" cy=\"50\" r=\"12\" fill=\"#7ee787\"/></svg>"
+}
